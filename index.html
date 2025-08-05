@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: 'Orbitron', sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: white;
+      padding: 20px;
+    }
+    header {
+      text-align: center;
+      padding: 40px 0;
+    }
+    h1 {
+      font-size: 3rem;
+      margin: 0;
+      text-shadow: 0 0 10px #00ffff;
+    }
+    p.tagline {
+      font-size: 1.2rem;
+      color: #aad;
+    }
+    .projects {
+      margin-top: 30px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .project-card {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 20px;
+      border-radius: 15px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .project-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 20px rgba(0, 255, 255, 0.3);
+    }
+    .project-card h2 {
+      margin: 0 0 10px;
+      font-size: 1.3rem;
+      color: #00ffff;
+    }
+    .project-card p {
+      font-size: 0.95rem;
+      color: #ccc;
+    }
+    .project-card a {
+      display: inline-block;
+      margin-top: 10px;
+      color: #00e0ff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      color: #aaa;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>👨‍💻 My Project Portfolio</h1>
+  <p class="tagline">System Engineering | Arduino | Web Dev</p>
+</header>
+
+<section class="projects">
+  <div class="project-card">
+    <h2>⏰ Project Arduino - Jam Digital</h2>
+    <p>Menampilkan jam lengkap di LCD dan respon suara pakai sensor.</p>
+    <a href="https://wokwi.com/projects/437494362855449601" target="_blank">Lihat Proyek</a>
+  </div>
+
+  <div class="project-card">
+    <h2>🎉 Project Arduino - Happy Birthday</h2>
+    <p>Halaman birthday interaktif dengan input tanggal lahir dan animasi.</p>
+    <a href="https://wokwi.com/projects/437493654565407745" target="_blank">Lihat Proyek</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 [Tomy] • Created with Tomy</p>
+</footer>
+
+</body>
+</html>
